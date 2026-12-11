@@ -1,0 +1,112 @@
+[
+  {
+    "guid": "com.yukilat.b016",
+    "version": "1.0.0",
+    "name": "B016",
+    "author": "yukilat",
+    "item_count": 2,
+    "file_size": 1246802,
+    "sha256": "720661cfcc940dcc249f513ac3a387ef0418a4b39c29ef6858df02a7420a7850",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.b016-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t010",
+    "version": "1.0.0",
+    "name": "T010",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 853362,
+    "sha256": "a7713a8f6c37e504910f6898d04b93996f96946f46bd5667d7329078e8072bc1",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t010-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t015",
+    "version": "1.0.0",
+    "name": "T015",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 921748,
+    "sha256": "4e0b7a011bd3435c952410a08b25a519b0652c3752e70357dcc01bfb608c7fee",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t015-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t023",
+    "version": "1.0.0",
+    "name": "T023",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 704597,
+    "sha256": "68d19960109830a180d28fd518edd393941491922d568db09ae6cb063f2ca8ca",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t023-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t024",
+    "version": "1.0.0",
+    "name": "T024",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 746614,
+    "sha256": "fff396e3cbb145f64bd19bc1eb3b1f57d485ea05b9101791ed22e92a9689b1a8",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t024-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t027",
+    "version": "1.0.0",
+    "name": "T027",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 914010,
+    "sha256": "cbaaf7ebee3860b2bdf70e4ed38ba66cbcbe579d9221500be43cfdc296542a21",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t027-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t032",
+    "version": "1.0.0",
+    "name": "T032",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 832794,
+    "sha256": "a5b4026ff23772389df190a7b32200b9f2a3c554f44454f8003477dfef1722d2",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t032-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t050",
+    "version": "1.0.0",
+    "name": "T050",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 905183,
+    "sha256": "464ada2fe4b3c2895e7fe3cc44427ef706b7533a231ac4dda136cde1fa333256",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t050-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t053",
+    "version": "1.0.0",
+    "name": "T053",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 707052,
+    "sha256": "8392dc8fddbd6eff4811d1e39964687cf88114a14154e38092d3e4c7eb80a740",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t053-1.0.0.zipmod"
+  },
+  {
+    "guid": "com.yukilat.t067",
+    "version": "1.0.0",
+    "name": "T067",
+    "author": "yukilat",
+    "item_count": 1,
+    "file_size": 894596,
+    "sha256": "a4d944173662b447cc4ed0fa7d529995d32bc0629b75d2f51d4b29dabbbebe5a",
+    "release_tag": "zipmods-0001",
+    "download_url": "https://github.com/lunaburg/star-manager-zipmods/releases/download/zipmods-0001/com.yukilat.t067-1.0.0.zipmod"
+  }
+]
